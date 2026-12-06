@@ -1,4 +1,5 @@
-MES TARIFS 0.2 — iPhone uniquement
-Héberger les fichiers ensemble sur une adresse HTTPS stable. Ouvrir dans Safari, Partager, Sur l’écran d’accueil. Ouvrir en ligne une première fois et vérifier ensuite le mode avion. Aucun hébergement fourni.
-Stockage IndexedDB local, sans compte ni serveur de données. Sauvegarde : Partager / enregistrer dans Fichiers, choisir iCloud Drive. Restauration depuis Fichiers, remplace les données après confirmation. Faire une sauvegarde avant toute mise à jour. iOS peut supprimer les données locales.
-Fonctions héritées de V0.1 : articles, fournisseurs, tarifs, historique, inventaires simples, CSV. Pas encore de XLSX, OCR, stock permanent, commandes, biométrie ou sauvegardes automatiques. Tests Safari/iPhone non réalisés.
+Mes tarifs V0.3 — prototype
+Avant mise à jour : exporter une sauvegarde JSON dans iCloud Drive.
+Remplacer les fichiers dans le même dépôt GitHub, sans supprimer l’application ni ses données.
+Fermer complètement l’application puis rouvrir en ligne. Répéter après publication si nécessaire.
+La base IndexedDB et sa clé restent identiques à V0.2.
